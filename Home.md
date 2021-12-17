@@ -1,7 +1,13 @@
 Welcome to the Intune One Data Collector wiki!
 
-[Troubleshooting](Troubleshooting)
+[FAQ](FAQ)
 
-[Data collected](Data collected)
+[Troubleshooting \- Errors running ODC](Troubleshooting)
 
-[Unable to download](Unable to download)
+[Data collected](DataCollected)
+
+[Known issues](KnownIssues)
+
+
+
+ 
